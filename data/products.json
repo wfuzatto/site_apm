@@ -1,0 +1,196 @@
+[
+  {
+    "name": "Passa Quatro",
+    "title": "A natureza em cada gota.",
+    "color": "#087b9c",
+    "dark": "#073747",
+    "products": [
+      [
+        "Sem gás",
+        "510 ml",
+        "pet510"
+      ],
+      [
+        "Com gás",
+        "510 ml",
+        "pet510"
+      ],
+      [
+        "Sem gás",
+        "310 ml",
+        "pet310"
+      ],
+      [
+        "Com gás",
+        "310 ml",
+        "pet310"
+      ],
+      [
+        "Sem gás Premium",
+        "310 ml",
+        "premium"
+      ],
+      [
+        "Com gás Premium",
+        "310 ml",
+        "premium"
+      ],
+      [
+        "Sem gás",
+        "1,5 L",
+        "pet1500"
+      ],
+      [
+        "Com gás",
+        "2 L",
+        "pet2000"
+      ],
+      [
+        "Sem gás",
+        "200 ml",
+        "cup200"
+      ],
+      [
+        "Sem gás",
+        "300 ml",
+        "cup300"
+      ],
+      [
+        "Sem gás",
+        "5 L",
+        "jug5"
+      ],
+      [
+        "Sem gás",
+        "10 L",
+        "jug10"
+      ],
+      [
+        "Sem gás",
+        "20 L",
+        "jug20"
+      ]
+    ]
+  },
+  {
+    "name": "Magna",
+    "title": "Leveza em cada momento.",
+    "color": "#278f83",
+    "dark": "#083c43",
+    "products": [
+      [
+        "Sem gás",
+        "510 ml",
+        "pet510"
+      ],
+      [
+        "Com gás",
+        "510 ml",
+        "pet510"
+      ],
+      [
+        "Sem gás",
+        "1,5 L",
+        "pet1500"
+      ],
+      [
+        "Com gás",
+        "2 L",
+        "pet2000"
+      ],
+      [
+        "Sem gás",
+        "5 L",
+        "jug5"
+      ],
+      [
+        "Sem gás",
+        "10 L",
+        "jug10"
+      ],
+      [
+        "Sem gás",
+        "20 L",
+        "jug20"
+      ]
+    ]
+  },
+  {
+    "name": "Frutix",
+    "title": "O encontro da natureza com o sabor.",
+    "color": "#d48524",
+    "dark": "#66330d",
+    "products": [
+      [
+        "Frutas cítricas",
+        "450 ml",
+        "juice450",
+        "#c7ae29"
+      ],
+      [
+        "Laranja e acerola",
+        "450 ml",
+        "juice450",
+        "#e56b21"
+      ],
+      [
+        "Maracujá e maçã",
+        "450 ml",
+        "juice450",
+        "#e2a522"
+      ],
+      [
+        "Uva e maçã",
+        "450 ml",
+        "juice450",
+        "#793c9b"
+      ],
+      [
+        "Pêssego e maçã",
+        "450 ml",
+        "juice450",
+        "#e38c67"
+      ],
+      [
+        "Frutas cítricas",
+        "300 ml",
+        "juice300",
+        "#c7ae29"
+      ]
+    ]
+  },
+  {
+    "name": "P4 Lemon",
+    "title": "Uma explosão de refrescância.",
+    "color": "#65a82c",
+    "dark": "#204d19",
+    "products": [
+      [
+        "Refrigerante de baixa caloria",
+        "500 ml",
+        "lemon500",
+        "#b8d86b"
+      ]
+    ]
+  },
+  {
+    "name": "Fórmula X",
+    "title": "Sabor que acompanha seu ritmo.",
+    "color": "#8e367a",
+    "dark": "#280e35",
+    "products": [
+      [
+        "Guaraná e açaí",
+        "450 ml",
+        "juice450",
+        "#612d55"
+      ],
+      [
+        "Guaraná e açaí",
+        "300 ml",
+        "juice300",
+        "#612d55"
+      ]
+    ]
+  }
+]
